@@ -1,6 +1,6 @@
-﻿{
+{
     "storeName":  "Ztark\u0027s Slate Official Plugins",
-    "updatedAt":  "2026-12-26T08:24:23Z",
+    "updatedAt":  "2026-12-26T08:45:41Z",
     "plugins":  [
                     {
                         "id":  "slate.studio.gif",
@@ -76,6 +76,21 @@
                         "sizeBytes":  29168,
                         "runInBackground":  true,
                         "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.themes.umamusume",
+                        "name":  "Umamusume Themes",
+                        "shortTabTitle":  "Umamusume themes",
+                        "version":  "1.0.0",
+                        "author":  "ztark",
+                        "category":  "ThemePack",
+                        "description":  "12 curated Umamusume character wallpapers (Night Board, Rose Kingdom I-III, Phalaenopsis I-II, Jungle Pocket I-II, Manhattan Cafe I-II, Mejiro McQueen I-II) with auto-matched character UI color palettes.",
+                        "iconKey":  "IconThemes",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.UmamusumeThemes.zip",
+                        "sha256":  "a76e760ea665b0229ca63020c0ad0a8fabee936398df4be0a50a75afc96811de",
+                        "sizeBytes":  5737437,
+                        "runInBackground":  false,
+                        "minHostVersion":  "5.1.0"
                     }
                 ]
 }
