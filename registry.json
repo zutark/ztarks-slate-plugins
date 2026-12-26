@@ -1,0 +1,81 @@
+﻿{
+    "storeName":  "Ztark\u0027s Slate Official Plugins",
+    "updatedAt":  "2026-12-26T08:24:23Z",
+    "plugins":  [
+                    {
+                        "id":  "slate.studio.gif",
+                        "name":  "GIF \u0026 Sticker Studio",
+                        "shortTabTitle":  "GIF studio",
+                        "version":  "1.0.0",
+                        "author":  "ztark",
+                        "category":  "Export",
+                        "description":  "2-pass adaptive 256-color GIF, 24-bit Animated WebP, and APNG Sticker studio with interactive crop, boomerang loop, meme captions, and Discord 10 MB / 512 KB / 256 KB auto-fit.",
+                        "iconKey":  "IconGif",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.GifStudio.zip",
+                        "sha256":  "467811a42b5c4883bea958ef2e0d13f55f12450129a207635059492645f1278f",
+                        "sizeBytes":  46664,
+                        "runInBackground":  false,
+                        "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.studio.audio",
+                        "name":  "Audio Wave Studio",
+                        "shortTabTitle":  "Audio studio",
+                        "version":  "2.0.0",
+                        "author":  "ztark",
+                        "category":  "Audio",
+                        "description":  "Clean-room Audacity-class multi-track DAW: stacked resizable stereo waveforms \u0026 STFT spectrogram, Copy/Cut/Paste, Time-Shift, Change Tempo/Pitch, 2-step FFT Spectral Noise Reduction, Generators, Live DSP Rack, and full ID3/Vorbis/MP4 Metadata + Cover Art exporter.",
+                        "iconKey":  "IconWaveform",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.AudioStudio.zip",
+                        "sha256":  "f090fcc25f8cc3bd5366fdcaa053eadb805a02e5dbd1010050ec3eabc7e37646",
+                        "sizeBytes":  67817,
+                        "runInBackground":  false,
+                        "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.studio.video",
+                        "name":  "Cinema Timeline Studio",
+                        "shortTabTitle":  "Video studio",
+                        "version":  "3.1.0",
+                        "author":  "ztark",
+                        "category":  "Studio",
+                        "description":  "Clean-room CapCut \u0026 DaVinci-inspired multi-track NLE: dynamic V1/V2/V3+ layered video \u0026 PiP tracks, automatic multi-stem A1/A2/A3+ audio extraction with live Audio FX DSP Rack, magnetic monitor snap, text \u0026 stickers, Green Screen cutout, Color Suite + .cube LUTs, and NVENC export.",
+                        "iconKey":  "IconStudioTimeline",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.VideoStudio.zip",
+                        "sha256":  "782e4e52ee4213f1d1b72168e9b73b3d674ce1f8792ee6d12914d89e742649a0",
+                        "sizeBytes":  99647,
+                        "runInBackground":  false,
+                        "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.utility.discord_rotator",
+                        "name":  "Discord Status Rotator",
+                        "shortTabTitle":  "Discord rotator",
+                        "version":  "2.0.0",
+                        "author":  "ztark",
+                        "category":  "Utility",
+                        "description":  "Upgraded Discord status, emoji, presence, bio \u0026 HypeSquad rotator: modern Protobuf /settings-proto/1 API with automatic fallback, HTTP 429 Retry-After backoff, 12s timeout guard, DPAPI encrypted token storage, dynamic templates ({time}, {date}, {uptime}), and background tray operation.",
+                        "iconKey":  "IconDiscordRotator",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.DiscordRotator.zip",
+                        "sha256":  "984aa8667f45be8109c76227437fe172fb3fdd65d1bd6da81b663b49c573bb85",
+                        "sizeBytes":  36043,
+                        "runInBackground":  true,
+                        "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.utility.roblox_toolkit",
+                        "name":  "Roblox Quick Killer \u0026 Multi-Roblox",
+                        "shortTabTitle":  "Roblox toolkit",
+                        "version":  "2.1.0",
+                        "author":  "ztark",
+                        "category":  "Utility",
+                        "description":  "Instant Win32 Roblox process killer with customizable global hotkey \u0026 double-tap mode (works fullscreen \u0026 in background tray), live per-window process monitor, and Multiple Roblox singleton mutex holder for unlimited simultaneous accounts.",
+                        "iconKey":  "IconRobloxToolkit",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.0.0/SlatePlugin.RobloxToolkit.zip",
+                        "sha256":  "bf33c86e8581442f8b812b566e7eefbb051308773fdf74f566a3b650aa2a32b4",
+                        "sizeBytes":  29168,
+                        "runInBackground":  true,
+                        "minHostVersion":  "5.0.0"
+                    }
+                ]
+}
