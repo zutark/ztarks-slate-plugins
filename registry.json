@@ -1,6 +1,6 @@
 {
     "storeName":  "Ztark\u0027s Slate Official Plugins",
-    "updatedAt":  "2026-12-29T07:29:22Z",
+    "updatedAt":  "2026-12-29T07:45:13Z",
     "plugins":  [
                     {
                         "id":  "slate.studio.gif",
@@ -96,14 +96,14 @@
                         "id":  "slate.utility.proxy_hub",
                         "name":  "Proxy Hub \u0026 App Router",
                         "shortTabTitle":  "Proxy hub",
-                        "version":  "1.0.1",
+                        "version":  "1.1.0",
                         "author":  "ztark",
                         "category":  "Utility",
-                        "description":  "All-in-one proxy controller \u0026 per-app router: built-in auth-stripping Mixed HTTP/SOCKS5 local relay (with optional LAN share for VR/phone), 1-click Windows System Proxy switcher with automatic backup/restore, auto-detection of local proxies (Clash/v2ray/SOCKS), exit IP \u0026 ping tester, DPAPI encrypted credentials, and 1-click Launch App Through Proxy (Discord, browsers, Steam, custom .exe).",
+                        "description":  "All-in-one proxy controller, per-app router \u0026 Quest VR relay: built-in auth-stripping Mixed HTTP + SOCKS5 TCP/UDP local relay, 1-click Quest VR LAN relay \u0026 QuestSplit.apk downloader (SHA-256 verified), Windows System Proxy backup/restore, auto-detection of local proxies (Clash/v2ray/SOCKS), exit IP tester, DPAPI encryption, and isolated browser/app launcher.",
                         "iconKey":  "IconPlugins",
-                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.2.1/SlatePlugin.ProxyHub.zip",
-                        "sha256":  "78614a938fa265ed56f9fa5fee6a3986207d6e667c954a463b1a79351360ef24",
-                        "sizeBytes":  49193,
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.3.0/SlatePlugin.ProxyHub.zip",
+                        "sha256":  "bde2f3d475f3765e7c423fd076b4d63dd4b8b705aaf69a347a487cdcec713eb5",
+                        "sizeBytes":  57920,
                         "runInBackground":  true,
                         "minHostVersion":  "5.0.0"
                     }
