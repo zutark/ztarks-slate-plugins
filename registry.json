@@ -1,6 +1,6 @@
 {
     "storeName":  "Ztark\u0027s Slate Official Plugins",
-    "updatedAt":  "2026-12-29T06:51:55Z",
+    "updatedAt":  "2026-12-29T07:11:01Z",
     "plugins":  [
                     {
                         "id":  "slate.studio.gif",
@@ -91,6 +91,21 @@
                         "sizeBytes":  5737437,
                         "runInBackground":  false,
                         "minHostVersion":  "5.1.0"
+                    },
+                    {
+                        "id":  "slate.utility.proxy_hub",
+                        "name":  "Proxy Hub \u0026 App Router",
+                        "shortTabTitle":  "Proxy hub",
+                        "version":  "1.0.0",
+                        "author":  "ztark",
+                        "category":  "Utility",
+                        "description":  "All-in-one proxy controller \u0026 per-app router: built-in auth-stripping Mixed HTTP/SOCKS5 local relay (with optional LAN share for VR/phone), 1-click Windows System Proxy switcher with automatic backup/restore, auto-detection of local proxies (Clash/v2ray/SOCKS), exit IP \u0026 ping tester, DPAPI encrypted credentials, and 1-click Launch App Through Proxy (Discord, browsers, Steam, custom .exe).",
+                        "iconKey":  "IconPlugins",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.2.0/SlatePlugin.ProxyHub.zip",
+                        "sha256":  "59deebf73128819930b2d53fdaad1dfc3c3fb37535d8fe99a62f151aa54e7bb3",
+                        "sizeBytes":  48694,
+                        "runInBackground":  true,
+                        "minHostVersion":  "5.0.0"
                     }
                 ]
 }
