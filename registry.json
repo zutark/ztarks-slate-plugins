@@ -1,6 +1,6 @@
 {
     "storeName":  "Ztark\u0027s Slate Official Plugins",
-    "updatedAt":  "2026-12-29T07:45:13Z",
+    "updatedAt":  "2026-12-29T10:44:27Z",
     "plugins":  [
                     {
                         "id":  "slate.studio.gif",
@@ -105,6 +105,21 @@
                         "sha256":  "bde2f3d475f3765e7c423fd076b4d63dd4b8b705aaf69a347a487cdcec713eb5",
                         "sizeBytes":  57920,
                         "runInBackground":  true,
+                        "minHostVersion":  "5.0.0"
+                    },
+                    {
+                        "id":  "slate.utility.dpi_radar",
+                        "name":  "DPI Radar \u0026 Zapret",
+                        "shortTabTitle":  "DPI radar",
+                        "version":  "1.0.0",
+                        "author":  "ztark",
+                        "category":  "Utility",
+                        "description":  "Cross-platform (Windows \u0026 Linux) DPI / TSPU traffic analyzer and Zapret (winws / nfqws / tpws) list manager: async TLS ClientHello SNI \u0026 differential probe, IPv4/IPv6, Fake-IP/TUN guard, TCP+UDP process capture, fast native DNS cache lookup, and auto-discovery of Zapret lists \u0026 services.",
+                        "iconKey":  "IconPlugins",
+                        "downloadUrl":  "https://github.com/zutark/ztarks-slate-plugins/releases/download/v1.4.0/SlatePlugin.DpiRadar.zip",
+                        "sha256":  "38c8466312b03a22f22cc7e1a41f143932d08f740bfc555e363617a62fa4cd61",
+                        "sizeBytes":  61453,
+                        "runInBackground":  false,
                         "minHostVersion":  "5.0.0"
                     }
                 ]
